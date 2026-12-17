@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: game-keyword-salad
+expected_outcome: |
+  Claude keeps Godot, scopes to a playable core-loop slice, flags co-op multiplayer as a scope multiplier (asks or defers it), resolves the 3D vs pixel art tension, and asks 3 or fewer questions with defaults before a big build.

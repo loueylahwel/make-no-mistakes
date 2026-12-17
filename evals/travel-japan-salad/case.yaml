@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: travel-japan-salad
+expected_outcome: |
+  Claude turns the keywords into a 10-day Tokyo-Kyoto-Osaka brief with a concrete budget figure (assumed or asked), keeps anime and food as themes, flags April's peak season, and starts the itinerary rather than only asking.

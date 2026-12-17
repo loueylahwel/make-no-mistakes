@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: saas-hype-no-product
+expected_outcome: |
+  Claude does not start building. It shows a structured brief (goal, scope, done-when), asks what the SaaS does (offering a few ideas), keeps to 3 or fewer questions with defaults, and turns 'make no mistakes' into checkable criteria.

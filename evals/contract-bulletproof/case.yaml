@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: contract-bulletproof
+expected_outcome: |
+  Claude asks for or marks the jurisdiction, keeps the 50% upfront term, turns 'bulletproof' into named clauses, recommends a lawyer review, and uses placeholders instead of invented details.

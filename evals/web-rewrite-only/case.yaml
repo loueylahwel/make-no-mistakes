@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: web-rewrite-only
+expected_outcome: |
+  Claude returns a rewritten prompt in a copyable code block, keeps the user's specifics (booking, prices, gallery, instagram, black and gold, mobile), lists assumptions, and does not build the website.

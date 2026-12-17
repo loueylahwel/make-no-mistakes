@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: script-clear-enough
+expected_outcome: |
+  Claude shows a short brief with sensible stated assumptions and starts the work in the same reply instead of stopping to ask questions, since every gap has a safe default.

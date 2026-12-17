@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: cover-letter-rewrite
+expected_outcome: |
+  Claude returns a rewritten prompt in a code block that keeps Nike, the marketing role, 2 years and social media, turns 'stand out' into concrete criteria, invents no achievements, and does not write the letter.
